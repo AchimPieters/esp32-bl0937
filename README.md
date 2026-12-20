@@ -99,3 +99,7 @@ void app_main(void)
 ## License
 
 MIT (see `LICENSE`).
+
+## Documentation
+
+The full guide with wiring, background and photos is on StudioPieters: https://www.studiopieters.nl/the-ultimate-guide-to-the-bl0937-energy-meter-ic/
